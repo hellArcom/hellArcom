@@ -1,11 +1,8 @@
-## Bonjour !
-
 <img src="hellArcom-card.svg" alt="hellArcom" width="100%">
 
-
-Systèmes, réseaux, cybersécurité et hardware.  
-Auteur de **Life RPG** (Flutter / Flask) et **//INFO**.  
-Administration système, réseaux, Linux, auto-hébergement, hardware pc/servuer et développement mobile/web/PC et sécurité offensive/défensive.
+- Systèmes, réseaux, cybersécurité et hardware.  
+- Auteur de **Life RPG** (Flutter / Flask) et **//INFO**.  
+- Administration système, réseaux, Linux, auto-hébergement, hardware pc/servuer et développement mobile/web/PC et sécurité offensive/défensive.
 
 ```text
 python, dart, html, css, bash, markdown, rust
