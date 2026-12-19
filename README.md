@@ -80,7 +80,7 @@ Application mobile open-source en **Flutter** qui gamifie le suivi des habitudes
 - Quêtes personnalisées, streaks, badges et mode Focus
 - Compatible Android, Linux et Windows
 
-[Repo](https://github.com/hellArcom/life_rpg) · [Site](https://liferpg.dpdns.org/)
+[Repo](https://github.com/hellArcom/life_rpg) - [Site](https://liferpg.dpdns.org/)
 
 </td>
 <td width="50%" valign="top">
@@ -88,7 +88,7 @@ Application mobile open-source en **Flutter** qui gamifie le suivi des habitudes
 ### 📚 //INFO
 Espace centralisé de documentation technique : bases, commandes, logiciels, processeurs et Windows.
 
-[Repo](https://github.com/hellArcom/-INFO) · [Site](https://hellarcom.github.io/-INFO/)
+[Repo](https://github.com/hellArcom/-INFO) - [Site](https://hellarcom.github.io/-INFO/)
 
 </td>
 </tr>
@@ -98,7 +98,7 @@ Espace centralisé de documentation technique : bases, commandes, logiciels, pro
 ### 💼 Portfolio
 Site personnel présentant mes compétences, mes réalisations et mon parcours technique.
 
-[Repo](https://github.com/hellArcom/Portfolio) · [Site](https://hellarcom.github.io/Portfolio/)
+[Repo](https://github.com/hellArcom/Portfolio) - [Site](https://hellarcom.github.io/Portfolio/)
 
 </td>
 <td width="50%" valign="top">
@@ -106,8 +106,8 @@ Site personnel présentant mes compétences, mes réalisations et mon parcours t
 ### ⏳ Jour-restant
 Page web qui compte les jours restants avant la fin des cours.
 
-[Repo](https://github.com/hellArcom/Jour-restant)
-
+[Repo](https://github.com/hellArcom/Jour-restant) -
+[Site](https://hellarcom.github.io/Jour-restant/)
 </td>
 </tr>
 <tr>
