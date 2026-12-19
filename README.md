@@ -8,7 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hellArcom-0f4954?style=for-the-badge&logo=googlechrome&logoColor=white)](https://hellarcom.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-hellArcom-176f76?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hellArcom)
-[![Mail](https://img.shields.io/badge/Mail-argam7300%40gmail.com-091720?style=for-the-badge&logo=gmail&logoColor=white)](mailto:argam7300@gmail.com)
+[![Mail](https://img.shields.io/badge/Mail-mail-091720?style=for-the-badge&logo=gmail&logoColor=white)](mailto:argam7300@gmail.com)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/L0Q724WK21)
 
 </div>
