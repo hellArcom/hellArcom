@@ -49,6 +49,7 @@ Passionné par l'informatique sous toutes ses formes, je construis des projets o
 
 <div align="center">
 
+### Langages & Développement
 ![Python](https://img.shields.io/badge/Python-176f76?style=for-the-badge&logo=python&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0f4954?style=for-the-badge&logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-091720?style=for-the-badge&logo=flutter&logoColor=white)
@@ -57,13 +58,23 @@ Passionné par l'informatique sous toutes ses formes, je construis des projets o
 ![Bash](https://img.shields.io/badge/Bash-091720?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-176f76?style=for-the-badge&logo=markdown&logoColor=white)
 
+### Web & Backend
 ![HTML5](https://img.shields.io/badge/HTML5-0f4954?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-091720?style=for-the-badge&logo=css3&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-091720?style=for-the-badge&logo=css&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-176f76?style=for-the-badge&logo=flask&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-0f4954?style=for-the-badge&logo=linux&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-091720?style=for-the-badge&logo=windows&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-0f4954?style=for-the-badge&logo=socketdotio&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-091720?style=for-the-badge&logo=gunicorn&logoColor=white)
 
-</div>
+### Systèmes, Infra & Outils
+![Linux](https://img.shields.io/badge/Linux-176f76?style=for-the-badge&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-0f4954?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-091720?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDUuNWw3LjUtMS4xVjExSDNWNi41em0wIDEzdDcuNSAxLjFWMTRIM3Y0LjV6TTExLjUgNC4yTDIxIDN2OEgxMS41VjQuMnptMCAxNi42TDIxIDIyVjE0SDExLjV2Ni44eiIvPjwvc3ZnPg==&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-176f76?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-0f4954?style=for-the-badge&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-091720?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-176f76?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0f4954?style=for-the-badge)
+
 
 ---
 
