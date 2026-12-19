@@ -1,5 +1,5 @@
-<img src="hellArcom-card.svg" alt="hellArcom" width="100%">
-
+<!-- img src="hellArcom-card.svg" alt="hellArcom" width="100%">
+--->
 <div align="center">
 
 ### Systèmes · Réseaux · Cybersécurité · Hardware
